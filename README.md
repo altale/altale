@@ -1,4 +1,4 @@
-## Hi there 👋
+I'm an LLM Infrastructure Engineer working on AI gateways and intelligent routing. Currently focused on [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router). Former NLP researcher, now exploring GPU programming and accelerated computing.
 
 <!--
 **altale/altale** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

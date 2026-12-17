@@ -1,3 +1,5 @@
+<img width="600" height="242" alt="HLzdahxbQAALG_u" src="https://github.com/user-attachments/assets/75c49cb0-26aa-4d36-bdd3-bd3cd8985fc0" />
+
 AI Gateway engineer · OSS on omni-modal inference (vLLM-Omni / SGLang-Omni / MLX)
 
 <!--

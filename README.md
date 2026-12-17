@@ -1,6 +1,7 @@
-<img width="600" height="242" alt="HLzdahxbQAALG_u" src="https://github.com/user-attachments/assets/75c49cb0-26aa-4d36-bdd3-bd3cd8985fc0" />
+<img width="600" height="195" alt="HLzdahxbQAALG_u" src="https://github.com/user-attachments/assets/ad190552-b927-4c89-9683-6a4e6acef316" />
 
-AI Gateway engineer · OSS on omni-modal inference (vLLM-Omni / SGLang-Omni / MLX)
+- AI Gateway engineer
+- OSS on omni-modal inference (vLLM-Omni / SGLang-Omni / MLX)
 
 <!--
 **altale/altale** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
